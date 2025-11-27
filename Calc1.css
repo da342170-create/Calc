@@ -1,0 +1,26 @@
+button{
+    color:azure;
+    font-size:medium;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(111, 95, 201);
+    cursor: pointer;
+}
+button:hover{
+    background-color:rgb(4, 4, 15);
+    color: rgb(198, 16, 16);
+}
+body{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(160, 174, 160);
+    
+}
+.footer{
+    text-align: center;
+    font-style: oblique;
+    font-size: medium;
+    color: tomato;
+
+    
+}

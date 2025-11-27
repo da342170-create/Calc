@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>My Page</title>
+      <link rel="stylesheet" href="./Calc1.css"></link>
+</head>
+<body>
+    <div class="header"></div>
+    <div class="section">
+        <label for="number1">
+            <input type="nmuber" id="number1" placeholder="Enter a number">
+        </label>
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="%">%</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <label for="number2">
+            <input type="number" id="number2" placeholder="Enter a number">
+        </label>
+        
+        <button onclick="calculate()">Result</button>
+        <h3 id="result"></h3>
+    </div>
+        <script src="./Calc1.js"></script>
+   
+        <footer>
+            <p>@Muhammad</p>
+        </footer>
+    
+</body>
+</html>
